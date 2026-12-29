@@ -59,8 +59,6 @@ Estimation par Monte-Carlo de la provision pour dépréciation durable d'un port
 
 ## Author
 
-*Group project carried out during the MSc. Co-authors to be credited.*
-
 **Souleymane Diabate**
 
 MSc Probability and Finance (El Karoui)
